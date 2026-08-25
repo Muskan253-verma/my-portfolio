@@ -1,9 +1,8 @@
 import { motion } from "framer-motion";
 import {
-  FaBuilding,
-  FaCalendarAlt
-} from "react-icons/fa6";
 
+  FaBuilding,
+} from "react-icons/fa";
 function Experience() {
   return (
     <section id="experience" className="section dark-section">
